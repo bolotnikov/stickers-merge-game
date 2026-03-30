@@ -1,0 +1,433 @@
+{
+  "type": "Container",
+  "props": {
+    "x": 0,
+    "y": 0,
+    "zIndex": 200
+  },
+  "components": {
+    "bottomPanelLayout": {
+      "type": "LevelGoalBottomPanelLayoutComponent",
+      "enabled": true,
+      "data": {}
+    },
+    "goalStagePanel": {
+      "type": "LevelGoalPanelComponent",
+      "enabled": true,
+      "data": {
+        "maxSlots": 10,
+        "sidePaddingPx": 36,
+        "slotY": 0
+      }
+    }
+  },
+  "actions": {
+    "hidePanel": {
+      "type": "GoalPanelHideAction",
+      "data": {
+        "durationMs": 250,
+        "ease": "power2.in"
+      }
+    }
+  },
+  "children": {
+    "background": {
+      "type": "Graphics",
+      "props": {
+        "width": 1,
+        "height": 1,
+        "color": "#FFFFFF",
+        "alpha": 0
+      }
+    },
+    "slotsContainer": {
+      "type": "Container",
+      "props": {
+        "x": 0,
+        "y": 0
+      },
+      "children": {
+        "slot_0": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/01_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/01_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_1": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/02_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/02_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_2": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/03_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/03_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_3": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/04_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/04_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_4": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/05_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/05_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_5": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/06_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/06_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_6": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/07_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/07_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_7": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/08_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/08_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_8": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/09_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/09_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        },
+        "slot_9": {
+          "type": "Container",
+          "props": {
+            "x": 0,
+            "y": 0,
+            "visible": false
+          },
+          "components": {
+            "slotVisual": {
+              "type": "GoalPlaceholderSlotComponent",
+              "enabled": true
+            }
+          },
+          "children": {
+            "icon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/10_0.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                }
+              }
+            },
+            "collectedIcon": {
+              "type": "Sprite",
+              "props": {
+                "asset": "images/stickers/01/10_3.png",
+                "anchor": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "visible": false,
+                "zIndex": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
